@@ -646,5 +646,197 @@
   "vale-c/orca-cyberpunk": {
     "ref": "main",
     "source": "default"
+  },
+  "AnhVanGiang/orca-agent-accounts": {
+    "ref": "main",
+    "source": "default"
+  },
+  "bakescakes/orca-plannotator-inbox": {
+    "ref": "main",
+    "source": "default"
+  },
+  "caocuong2404/orca-observability": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Catalina-Automation/sabino-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "choihjin/orca-hwp": {
+    "ref": "main",
+    "source": "default"
+  },
+  "codewiresh/codewire": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cryptosecco/orca-regia-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "DueGin/orca-ensemble": {
+    "ref": "main",
+    "source": "default"
+  },
+  "howarewoo/bot-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jdflament/orca-coordinator": {
+    "ref": "main",
+    "source": "default"
+  },
+  "kevmansilla/orca-command-deck": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Kyino-Pan/agents-director": {
+    "ref": "main",
+    "source": "default"
+  },
+  "lamtuanvu/pacer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mostlyheath/stillwater": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mqnoy/orca-antigravity-flow": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Nomadiction8991/terminal-clearup": {
+    "ref": "main",
+    "source": "default"
+  },
+  "rizanw/steno-spec": {
+    "ref": "main",
+    "source": "default"
+  },
+  "samfaina/orca-kickoff": {
+    "ref": "main",
+    "source": "default"
+  },
+  "truongthanhquan/orca-cloudflare-relay-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "actus7/orca-autocomplete": {
+    "ref": "main",
+    "source": "default"
+  },
+  "aamonnaig4/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "aliuda/orca-lark-bot": {
+    "ref": "main",
+    "source": "default"
+  },
+  "baboleevan/orca-explorer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "boxcompute/orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cattfan/orca-enhance-prompt": {
+    "ref": "main",
+    "source": "default"
+  },
+  "chantawat741/isometric-pixel-art": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cnzgray/orca-mattpocock-workflow": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Computerhof/orca-merge-review": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ddochi-nyang/bot-world-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dungnt95/orca-flexoki-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "EmptyWave/orca-workflow": {
+    "ref": "main",
+    "source": "default"
+  },
+  "geq1fan/orca-chat-reclaim": {
+    "ref": "main",
+    "source": "default"
+  },
+  "guilatrova/bot-kanban-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "hangams84/orca-file-preview": {
+    "ref": "main",
+    "source": "default"
+  },
+  "oddieradhie/orca-jenkins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "SpatariuRares/agent-config-manager": {
+    "ref": "main",
+    "source": "default"
+  },
+  "srp-david/orca-deployment-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "thailoc-dev/orca-rose-pine": {
+    "ref": "main",
+    "source": "default"
+  },
+  "vrwolf1004/orca-obsidian": {
+    "ref": "main",
+    "source": "default"
+  },
+  "heyangguang/orca-quota-guard": {
+    "ref": "main",
+    "source": "default"
+  },
+  "heyangguang/orca-token-meter": {
+    "ref": "main",
+    "source": "default"
+  },
+  "icaceresc/b-side": {
+    "ref": "main",
+    "source": "default"
+  },
+  "itsmanelvelasco/orca-control-room": {
+    "ref": "main",
+    "source": "default"
+  },
+  "renhaha6/magpie-orca-quotas": {
+    "ref": "main",
+    "source": "default"
+  },
+  "rickyking/orca-tasks": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Vann-Dev/orca-indonesian-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "vikashruhilgit/loomwright-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "zxcvii/orca-mcp-sidebar": {
+    "ref": "main",
+    "source": "default"
   }
 }

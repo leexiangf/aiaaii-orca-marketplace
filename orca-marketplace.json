@@ -987,6 +987,30 @@
       ]
     },
     {
+      "id": "heyangguang.quota-guard",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/heyangguang/orca-quota-guard.git",
+        "ref": "main"
+      },
+      "description": "实时监控 Antigravity 配额效率倍率（#1890 自定义 Agent 4× 漂移检测）、后台安全预检 429 级联异常（#1886），并提供用户可控的自定义 Agent 拦截与紧急熔断保护。",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "heyangguang.token-meter",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/heyangguang/orca-token-meter.git",
+        "ref": "main"
+      },
+      "description": "统计 Orca 及本机各 Coding Agent（Antigravity、Codex、Claude Code、Gemini CLI、OpenCode 等）的 Token 消耗、预估费用、缓存命中与净节省。",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "heyfey.vaporview",
       "source": {
         "kind": "git",
@@ -1018,6 +1042,30 @@
         "ref": "main"
       },
       "description": "Shows the notifications of i2a (inbox2agent) in Orca and on the phones that are paired with Orca.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "icaceresc.b-side",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/icaceresc/b-side.git",
+        "ref": "main"
+      },
+      "description": "Listen to and manage your own music collection from Orca while you build with agents. On your PC or in your OneDrive, with synced lyrics, three skins and a DJ any agent can drive; Windows only, it plays through AIMP (free).",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "itsmanelvelasco.control-room",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/itsmanelvelasco/orca-control-room.git",
+        "ref": "main"
+      },
+      "description": "One panel for what waits on you and where each piece of work stands: bot items, gates, Runs, tasks, workers and agents. Read only.",
       "categories": [
         "commands-panels"
       ]
@@ -1659,6 +1707,30 @@
       ]
     },
     {
+      "id": "renhaha6.magpie-quotas",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/renhaha6/magpie-orca-quotas.git",
+        "ref": "main"
+      },
+      "description": "在 Orca 底部状态栏与侧边栏中实时显示 Magpie 配置的 AI 订阅配额与重置时间（支持本机与 Tailscale/局域网远程访问）。",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "rickyking.agent-tasks",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "main"
+      },
+      "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "rizanw.steno",
       "source": {
         "kind": "git",
@@ -2115,6 +2187,30 @@
       ]
     },
     {
+      "id": "Vann-Dev.indonesian",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Vann-Dev/orca-indonesian-plugin.git",
+        "ref": "main"
+      },
+      "description": "Antarmuka Orca dalam bahasa Indonesia.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "vikashruhilgit.loomwright-orca",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/vikashruhilgit/loomwright-orca.git",
+        "ref": "main"
+      },
+      "description": "PR claims shared with Loomwright (take, renew, release, check; agents kept off PRs someone else holds), per-project merge settings set up in the panel, and the merge decision and handoff for a pr-merge bot, who is working what per project, and a guard: only pr-merge merges, no ag",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "vrwolf1004.obsidian-for-orca",
       "source": {
         "kind": "git",
@@ -2218,6 +2314,18 @@
         "ref": "main"
       },
       "description": "Startet automatisch oder per Cmd+Alt+R die Prio-1-Route im ersten Terminal des aktiven Worktrees. Cmd+Alt+S startet im Splitscreen, Cmd+Alt+M startet direkt auf main. Cmd+Alt+N schaltet mit /compact auf das nächste Modell um.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "zxcvii.mcp-sidebar",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/zxcvii/orca-mcp-sidebar.git",
+        "ref": "main"
+      },
+      "description": "Lists the MCP servers installed for Orca and your coding agents, read from their config files on this machine.",
       "categories": [
         "commands-panels"
       ]
