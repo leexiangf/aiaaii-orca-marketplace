@@ -1647,6 +1647,18 @@
       ]
     },
     {
+      "id": "nirholas.three-ws",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/nirholas/three.ws.git",
+        "ref": "main"
+      },
+      "description": "Gives the agents Orca launches the three.ws 3D studio over MCP: search a catalog of ready-made 3D assets and the docs, and (with a free three.ws account) make, refine, rig and render a model.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "nixlim.matrix-theme",
       "source": {
         "kind": "git",
@@ -2088,6 +2100,18 @@
       "description": "Live todo list and subagent status of the omp session running in the focused worktree.",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "teck-lab.teck-sbx-recipes",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Teck-Lab/Teck.Orca.git",
+        "ref": "main"
+      },
+      "description": "One persistent Docker Sandbox per project with native SSH, Orca-managed daemon, OMP and optional local KIND. Retains recovery for older sandboxes.",
+      "categories": [
+        "remote-vms"
       ]
     },
     {
