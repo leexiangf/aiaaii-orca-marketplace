@@ -351,6 +351,18 @@
       ]
     },
     {
+      "id": "cfqlilei.git-graph-panel",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/cfqlilei/orca-git-graph-plugin.git",
+        "ref": "main"
+      },
+      "description": "A GitLens-style commit graph panel: multi-repo discovery, branch topology, change list and inline diff, read-only end to end.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "chantawat741.pixel-base",
       "source": {
         "kind": "git",
@@ -699,6 +711,18 @@
       ]
     },
     {
+      "id": "Etherll.usage-insights",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Etherll/orca-usage-insights.git",
+        "ref": "main"
+      },
+      "description": "Charts of your Claude Code, Codex and OpenCode token use and estimated API cost by day, project, model and machine, plus a Breakdown of what the spend went on, down to the file or command, with prompts your agent can use to explain the costly patterns. Reads local transcripts and",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "faisalmuhammad.assets-library",
       "source": {
         "kind": "git",
@@ -915,6 +939,18 @@
       ]
     },
     {
+      "id": "gTauro8.release-control",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gTauro8/orca-release.git",
+        "ref": "main"
+      },
+      "description": "Release board for the orca-release skills: every project lit by its release state, opened from any project, with one button to pull, fetch, push, open a PR, deploy or start dev in the right workspace — terminals where no judgement is needed, agents where it is.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "guilatrova.bot-kanban-board",
       "source": {
         "kind": "git",
@@ -934,6 +970,18 @@
         "ref": "main"
       },
       "description": "Makes every workspace Orca creates a Nirvana project, and shows the Nirvana runs in progress in the status bar and a sidebar panel.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Hadisd.markdown-colorize",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Hadisd/markdown-colorize.git",
+        "ref": "main"
+      },
+      "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [
         "commands-panels"
       ]
@@ -1431,6 +1479,18 @@
       ]
     },
     {
+      "id": "matteoeusebi.italiano",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "main"
+      },
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.282. Pacchetto della community, non ufficiale.",
+      "categories": [
+        "languages"
+      ]
+    },
+    {
       "id": "mattjohnson.sbx-recipes",
       "source": {
         "kind": "git",
@@ -1575,6 +1635,18 @@
       ]
     },
     {
+      "id": "ngoohebi.oah",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ngoohebi/orca-auto-handoff.git",
+        "ref": "main"
+      },
+      "description": "OAH (Orca Auto Hand-off): CLI-first automatic account hand-off daemon (`oah` / `oahd`) with a thin Orca panel and event bridge.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "nixlim.matrix-theme",
       "source": {
         "kind": "git",
@@ -1647,6 +1719,18 @@
       ]
     },
     {
+      "id": "penguinwokrs.items-board",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/penguinwokrs/orca-items-board.git",
+        "ref": "main"
+      },
+      "description": "A wide board of every Orca bot's Items by status, narrowed by request (chat), with each Needs you question, its history and the bot's suggested replies one click away. English and Japanese.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "petercr.entire",
       "source": {
         "kind": "git",
@@ -1654,6 +1738,18 @@
         "ref": "main"
       },
       "description": "Entire trails, findings and checkpoints for your Orca workspaces.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "peterhiroshi-hub.cyber-hq-radar",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
+        "ref": "main"
+      },
+      "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [
         "commands-panels"
       ]

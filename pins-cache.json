@@ -838,5 +838,37 @@
   "zxcvii/orca-mcp-sidebar": {
     "ref": "main",
     "source": "default"
+  },
+  "cfqlilei/orca-git-graph-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Etherll/orca-usage-insights": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gTauro8/orca-release": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Hadisd/markdown-colorize": {
+    "ref": "main",
+    "source": "default"
+  },
+  "matteoeusebi/orca-italiano": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ngoohebi/orca-auto-handoff": {
+    "ref": "main",
+    "source": "default"
+  },
+  "penguinwokrs/orca-items-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "peterhiroshi-hub/cyber-hq-radar": {
+    "ref": "main",
+    "source": "default"
   }
 }
