@@ -870,5 +870,161 @@
   "peterhiroshi-hub/cyber-hq-radar": {
     "ref": "main",
     "source": "default"
+  },
+  "nirholas/three.ws": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Teck-Lab/Teck.Orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "BautistaPessagno/orca-calendar": {
+    "ref": "main",
+    "source": "default"
+  },
+  "BautistaPessagno/orca-capture": {
+    "ref": "main",
+    "source": "default"
+  },
+  "canhta/orcaffein": {
+    "ref": "main",
+    "source": "default"
+  },
+  "CarlosManuelDiaz/agent-relay": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ChristianOrrala/agents": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ChristianOrrala/orca-workflow-watch": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Contextum-AI/orca-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dinhkarate/orca-incognito": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dinhkarate/orca-quota": {
+    "ref": "main",
+    "source": "default"
+  },
+  "durumari-cloud/orca-durumari-context": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Erlhon9/orca-pod": {
+    "ref": "main",
+    "source": "default"
+  },
+  "eRom/orca-plugin-agent-network": {
+    "ref": "main",
+    "source": "default"
+  },
+  "eveetc/flutter-dart-orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "everlightlabs/orca-plugin-multica": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Fullchee/orca-open-pr": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Fullchee/orca-speak-reply": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gentilfp/orca-post-it": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jacob-huang/orca-voice-alerts": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Jeong-Jae-Hun/orca-ping-public": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Ki-re/orca-agy-accounts-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "kl3inIT/hypomnema": {
+    "ref": "main",
+    "source": "default"
+  },
+  "linkchain-corp/manmonths": {
+    "ref": "main",
+    "source": "default"
+  },
+  "lklBESCooperation/orca-plugin-pm-spec": {
+    "ref": "main",
+    "source": "default"
+  },
+  "MarciusMcflay/antigravity-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mathiassol/prisjakt-tracker": {
+    "ref": "main",
+    "source": "default"
+  },
+  "matiaz/orca-pulse": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Miragon/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mnm-matin/threadex": {
+    "ref": "main",
+    "source": "default"
+  },
+  "nikolasgannon/orca-swarm-visualiser": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ossianravn/orca-cache-expiry": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ozzy-e/agent-headquarters": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sergei-Popov/orca-class-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shelmecha/doki-orca-dark-2": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shu-vro/orca-read-aloud": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shun-shobon/orca-cloudflare-access": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sn-Kinos/just-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "tasker-systems/temper-contrib": {
+    "ref": "main",
+    "source": "default"
   }
 }
