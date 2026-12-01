@@ -1026,5 +1026,365 @@
   "tasker-systems/temper-contrib": {
     "ref": "main",
     "source": "default"
+  },
+  "AbdelrahmanAboegela/orca-tilawa": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ablause/orca-bot-inbox": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Acture/bot-context-sync": {
+    "ref": "main",
+    "source": "default"
+  },
+  "adamski93/fuel-gauge-for-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "adamthewilliam/orca-pr-tour": {
+    "ref": "main",
+    "source": "default"
+  },
+  "aElDi/orca-agent-advisor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "albuquerquesz/orca-github-light-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "allgorithm/worktree-skills": {
+    "ref": "main",
+    "source": "default"
+  },
+  "AnhTuan2111/orca-megazinee": {
+    "ref": "main",
+    "source": "default"
+  },
+  "apple-ouyang/orca-ai-tab-rename": {
+    "ref": "main",
+    "source": "default"
+  },
+  "astomodynamics/castor-pollux-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "barrydobson/voltaic": {
+    "ref": "main",
+    "source": "default"
+  },
+  "brayanibp/orca-agy-quota": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cdalton713/work-graph": {
+    "ref": "main",
+    "source": "default"
+  },
+  "chrisluo5311/orca-claude-trajectory": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ChristianOrrala/umber-calm": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cuni0716/monokai-pro-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "DavidSeptimus/armada-theme-orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dohaidang/orca-wallpaper-studio": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dustywusty/yak-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "etheranl/reviewdock": {
+    "ref": "main",
+    "source": "default"
+  },
+  "fatjyc/orca-english-branches": {
+    "ref": "main",
+    "source": "default"
+  },
+  "favasconcelos/ftools-orca-pod": {
+    "ref": "main",
+    "source": "default"
+  },
+  "fml-inc/orca-fml": {
+    "ref": "main",
+    "source": "default"
+  },
+  "fujiten/orca-chat-milestone": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gokul-kulkarni/narada": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gvillarroel/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "h3x89/orca-playbooks": {
+    "ref": "main",
+    "source": "default"
+  },
+  "henrychea/itachi.nvim": {
+    "ref": "main",
+    "source": "default"
+  },
+  "hseunghwan/orca-coordinator-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "HSnils/orca-github-notifications": {
+    "ref": "main",
+    "source": "default"
+  },
+  "hu-qi/orca-grape-tasks": {
+    "ref": "main",
+    "source": "default"
+  },
+  "incompletebiped/orca-localdock": {
+    "ref": "main",
+    "source": "default"
+  },
+  "inody/orca-solarized-dark-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Irozuku/backdrop": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jalarrea2/orca-agent-trace": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jandrabekcz/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jenice11/orca-pokemon": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jonahcui/orca-meegle-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "juansarnaude/OrcaJ": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jz-wilson/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "leeleelee3264/spyhop-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LielinaH/pixel-office-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LifeGood-acc/3d-modeler": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LifeGood-acc/model-viewer-3d": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LifeGood-acc/step-viewer-3d": {
+    "ref": "main",
+    "source": "default"
+  },
+  "lindoo67/orca-x-feed": {
+    "ref": "main",
+    "source": "default"
+  },
+  "llucasshenrique/godot-companion": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mbouclas/orca-headroom-stats": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mcxinyu/adb-helper-orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mercs600/orca-cezar-monitor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "MichelVelzr/ork-dbclient": {
+    "ref": "main",
+    "source": "default"
+  },
+  "moilolon/orca-sfcc-tools": {
+    "ref": "main",
+    "source": "default"
+  },
+  "monarchmaisuriya/contextualise-orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "monarchmaisuriya/zinc-orca-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mrksoftware/orca-pod": {
+    "ref": "main",
+    "source": "default"
+  },
+  "nodesource/nodesource-orca-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "noripi10/orca-expo-themes": {
+    "ref": "main",
+    "source": "default"
+  },
+  "omerfarukgzr/orca-git-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "pcauhi/orca-hairline-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Philopateer2099/micro-bridge": {
+    "ref": "main",
+    "source": "default"
+  },
+  "pinion05/coffinfish": {
+    "ref": "main",
+    "source": "default"
+  },
+  "pinion05/orca-todoist": {
+    "ref": "main",
+    "source": "default"
+  },
+  "pinomaker-hoo/pino-workbench": {
+    "ref": "main",
+    "source": "default"
+  },
+  "psaren/orca-magpie-monitor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "rickyoliva/keep-awake": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Roc-Solid/rocx": {
+    "ref": "main",
+    "source": "default"
+  },
+  "RonanCodes/orca-conductor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "rzkmak/orca-neuralwatt-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "salihkilic/orca_youtrack_plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sergei-Popov/orca-api-spec-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shakechi/orca-prs": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shelmecha/doki-orca-dark-1": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shumkov/orca-cliproxy-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "sleet1k/orca-quota-panel": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sotoru/orca-fallow": {
+    "ref": "main",
+    "source": "default"
+  },
+  "STAIxBWLB/ahub-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Thundernerd/OrcaOverview": {
+    "ref": "main",
+    "source": "default"
+  },
+  "tqer39/orca-agent-map": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Traves-Theberge/Retune": {
+    "ref": "main",
+    "source": "default"
+  },
+  "TrueTickets/orca-shortcut": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Vann-Dev/orca-palenight-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "vrwolf1004/orca-tetris": {
+    "ref": "main",
+    "source": "default"
+  },
+  "weixijia/orca-remote-activity-monitor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "wjw0315/git-panel-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "woodfishhhh/better-project-tree": {
+    "ref": "main",
+    "source": "default"
+  },
+  "wqliang/orca-wecom-bridge": {
+    "ref": "main",
+    "source": "default"
+  },
+  "xavhan/orca-dreamdesk": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ymotongpoo/grafana-color-scheme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "yyq19990828/orchestration-panel": {
+    "ref": "main",
+    "source": "default"
   }
 }
