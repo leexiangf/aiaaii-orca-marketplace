@@ -25,9 +25,9 @@ https://github.com/leexiangf/aiaaii-orca-marketplace.git
 
 ## Counts
 
-- Plugins listed: **241**
+- Plugins listed: **331**
 - Skipped (unverified / official / marketplace-type): **65**
-- Generated: 2026-11-30T01:20:41.956Z
+- Generated: 2026-12-01T02:21:35.320Z
 
 ## Website
 
