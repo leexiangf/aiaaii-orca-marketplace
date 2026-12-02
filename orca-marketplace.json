@@ -75,6 +75,18 @@
       ]
     },
     {
+      "id": "adam-jackson-cf.terminal-sections",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/adam-jackson-cf/oh-mi-pi-config.git",
+        "ref": "main"
+      },
+      "description": "Generated terminal colours paired with the chat palette, with dark and light slots.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "adamski93.fuel-gauge",
       "source": {
         "kind": "git",
@@ -243,6 +255,18 @@
       ]
     },
     {
+      "id": "andypeters.changes-and-pr-sidebar",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
+        "ref": "main"
+      },
+      "description": "Git changes and GitHub pull requests for local and remote workspaces in one Orca sidebar tab.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "angelcrown24.traffic-light",
       "source": {
         "kind": "git",
@@ -300,6 +324,42 @@
       "description": "Auto-name new Orca chat tabs on their first message, manually retitle any tab from its conversation, switch models live, and undo renames.",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "apple-ouyang.antigravity-usage",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/apple-ouyang/orca-antigravity-usage.git",
+        "ref": "main"
+      },
+      "description": "Track Antigravity (agy CLI) 5-hour and weekly quota across multiple accounts in Orca's status bar and a Magpie-inspired sidebar panel with live local reset countdowns and isolated sandbox refreshes.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "apple-ouyang.live-usage",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/apple-ouyang/orca-live-usage.git",
+        "ref": "main"
+      },
+      "description": "Live decode speed (tok/s), cache-hit rate, TTFT, and recent turn cost across local AI coding agents (Claude Code, Codex, Pi, Grok, DSH, Droid) in Orca's status bar and sidebar panel.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "apple-ouyang.office-preview",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/apple-ouyang/orca-office-preview.git",
+        "ref": "main"
+      },
+      "description": "Preview Word (.docx, .docm), Excel (.xlsx, .xlsm), and PowerPoint (.pptx, .pptm) files offline inside Orca editor tabs.",
+      "categories": [
+        "editors"
       ]
     },
     {
@@ -435,6 +495,18 @@
       ]
     },
     {
+      "id": "BautistaPessagno.linear-issues",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/BautistaPessagno/orca-linear.git",
+        "ref": "main"
+      },
+      "description": "Your Linear issues in Orca's sidebar: everything assigned to you grouped by status, the current cycle, the team's backlog and triage, with issue details, comments and quick changes, plus a status bar count. Works through Orca's own Linear connection, no setup. Not affiliated with",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "BautistaPessagno.now-playing",
       "source": {
         "kind": "git",
@@ -456,6 +528,18 @@
       "description": "Edit Markdown directly in a rendered view, with local spelling and grammar checks powered by Harper. Includes Mermaid diagrams, maths, themes and recoverable drafts.",
       "categories": [
         "editors"
+      ]
+    },
+    {
+      "id": "bit0x43.amber-chronometer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/bit0x43/amber-chronometer-orca.git",
+        "ref": "main"
+      },
+      "description": "Retro amber-CRT app and terminal themes in the style of a brass-era instrument, in classic and soft variants.",
+      "categories": [
+        "themes"
       ]
     },
     {
@@ -555,6 +639,30 @@
       ]
     },
     {
+      "id": "CedarLoom.cedarloom",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/CedarLoom/orca-cedarloom.git",
+        "ref": "main"
+      },
+      "description": "Shows the open CedarLoom owner questions and the run state of the repositories you watch, read with the signed-in GitHub CLI.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "CedarLoom.cswap",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/CedarLoom/orca-cswap.git",
+        "ref": "main"
+      },
+      "description": "Shows the active Claude account and its 5-hour usage from claude-swap (cswap).",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "cemalkilic.lima-recipes",
       "source": {
         "kind": "git",
@@ -574,6 +682,18 @@
         "ref": "main"
       },
       "description": "A GitLens-style commit graph panel: multi-repo discovery, branch topology, change list and inline diff, read-only end to end.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "chabinhwang.hwp-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/chabinhwang/orca-hwp-viewer.git",
+        "ref": "main"
+      },
+      "description": "Orca에서 한글 문서를 볼 수 있습니다. Read Hangul (.hwp, .hwpx) documents in Orca with their original page layout.",
       "categories": [
         "commands-panels"
       ]
@@ -687,6 +807,18 @@
       ]
     },
     {
+      "id": "cobeo2004.context-switcher",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/cobeo2004/context-switcher.git",
+        "ref": "main"
+      },
+      "description": "Hand a conversation from one coding agent to another, carrying the context forward.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "codeious.boat-sandbox",
       "source": {
         "kind": "git",
@@ -759,6 +891,18 @@
       ]
     },
     {
+      "id": "crilofer.streamdeck-bridge",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/crilofer/orca-streamdeck.git",
+        "ref": "main"
+      },
+      "description": "Shows your agents and bots on an Elgato Stream Deck: their status on keys, and taps that open a workspace or a bot, go to an agent or start one.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "cryptosecco.regia",
       "source": {
         "kind": "git",
@@ -790,6 +934,18 @@
         "ref": "main"
       },
       "description": "Where the fwx session of the workspace in view stands: project, stage and part.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "davide97g.orchina",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/davide97g/orchina.git",
+        "ref": "main"
+      },
+      "description": "Kawaii orca dials for your Claude, Codex and Cursor usage windows, your agent sessions and subagents in orbit, and what your subscription is worth at API prices.",
       "categories": [
         "commands-panels"
       ]
@@ -843,6 +999,30 @@
       ]
     },
     {
+      "id": "DevDog-Lab.antigravity-usage",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN.git",
+        "ref": "main"
+      },
+      "description": "Unofficial macOS plugin that shows Antigravity CLI quota usage in Orca.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "devopsfortunato.auto-compact",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/devopsfortunato/orca-auto-compact.git",
+        "ref": "main"
+      },
+      "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k) across all Orca harnesses.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "diman0111.russian",
       "source": {
         "kind": "git",
@@ -852,6 +1032,18 @@
       "description": "Russian translation of Orca Settings: navigation, section headings, and setting descriptions.",
       "categories": [
         "languages"
+      ]
+    },
+    {
+      "id": "dimsedra.borderless-mono",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/dimsedra/borderless-mono.git",
+        "ref": "main"
+      },
+      "description": "Borderless monochrome dark and light app and terminal themes for Orca.",
+      "categories": [
+        "themes"
       ]
     },
     {
@@ -879,6 +1071,18 @@
       ]
     },
     {
+      "id": "dnslin.refra",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/dnslin/refra.git",
+        "ref": "main"
+      },
+      "description": "让原终端Agent主持多席位讨论，在Orca侧栏查看独立提案、交叉评审与引用追问。",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "dohaidang.living-ascii-themes",
       "source": {
         "kind": "git",
@@ -888,6 +1092,18 @@
       "description": "Animated ASCII wallpapers with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set &quot;Background Opacity&quot; below 1 and turn off &quot;Reduce Visual Effects&quot;",
       "categories": [
         "icons"
+      ]
+    },
+    {
+      "id": "dohaidang.request-lab",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/dohaidang/orca-request-lab.git",
+        "ref": "main"
+      },
+      "description": "Send HTTP requests and inspect responses directly inside Orca.",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -963,6 +1179,18 @@
       ]
     },
     {
+      "id": "Ebbop.italiano",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Ebbop/orca-italiano.git",
+        "ref": "main"
+      },
+      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.902 testi su 23.902 (100%), allineato a Orca 1.4.285. Pacchetto della community, non ufficiale.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "ehart004.monokai-theme",
       "source": {
         "kind": "git",
@@ -972,6 +1200,18 @@
       "description": "Monokai for Orca's app, editor and terminal: the classic palette, plus a variant matching VS Code's built-in Monokai.",
       "categories": [
         "themes"
+      ]
+    },
+    {
+      "id": "eliaheinzer.today-panel",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/eliaheinzer/orca-nova-panel.git",
+        "ref": "main"
+      },
+      "description": "Nova SBE daily dashboard for Orca: today's schedule, open tasks with status bars and their requirements, deadlines, unread Nova mail, and your Mac calendars in the Calendar plugin's original design (MIT, Bautista Pessagno). Read-only.",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -1287,6 +1527,30 @@
       ]
     },
     {
+      "id": "FelipeMayerDev.omarchy-sync",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/FelipeMayerDev/omarchy-theme-sync.git",
+        "ref": "main"
+      },
+      "description": "Follow the current Omarchy palette across Orca's interface, editor and terminal.",
+      "categories": [
+        "themes"
+      ]
+    },
+    {
+      "id": "fiddeb.specplanner",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/fiddeb/specplanner.git",
+        "ref": "main"
+      },
+      "description": "Plan with Codex using OpenSpec documents, revision-aware reviews, and an Excalidraw board.",
+      "categories": [
+        "editors"
+      ]
+    },
+    {
       "id": "first-fluke/oh-my-agent",
       "source": {
         "kind": "git",
@@ -1306,6 +1570,18 @@
         "ref": "main"
       },
       "description": "See your teammates' recent agent sessions for this repository and hand context to your agent, using the FML CLI.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "FrancisVega.claude-cache-panel",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/FrancisVega/claude-cache-panel.git",
+        "ref": "main"
+      },
+      "description": "Live Claude Code sessions and how long each one's prompt cache has left, in a panel and in the status bar. Needs the cache-countdown mod for Claude Code, from the same repository.",
       "categories": [
         "commands-panels"
       ]
@@ -1342,6 +1618,18 @@
         "ref": "main"
       },
       "description": "A status bar button that reads the focused workspace's last agent reply aloud, and a sidebar panel to pick an earlier one, in chat tabs and terminals. macOS only.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Fullchee.you-should-know",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Fullchee/orca-you-should-know.git",
+        "ref": "main"
+      },
+      "description": "Shows the notes Claude Code's built-in &quot;You should know&quot; mod made in the focused workspace's terminal sessions.",
       "categories": [
         "commands-panels"
       ]
@@ -1443,6 +1731,30 @@
       ]
     },
     {
+      "id": "gokul-kulkarni.narada",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gokul-kulkarni/narada-orca.git",
+        "ref": "main"
+      },
+      "description": "Send your saved Narada and Postman collection requests from Orca's sidebar: pick a request and an environment, edit its params, headers and body, read the response, or save a new request from cURL.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "gokul-kulkarni.objectlens",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gokul-kulkarni/objectlens.git",
+        "ref": "main"
+      },
+      "description": "Explore JSON, YAML and Python repr() files as a searchable tree or graph, beside Source.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "gook-lab.agent-scheduler",
       "source": {
         "kind": "git",
@@ -1450,6 +1762,18 @@
         "ref": "main"
       },
       "description": "Sends a prompt to a Claude Code, Codex or Gemini CLI terminal in Orca at set times — every day, on weekdays, on picked days or dates, or every N minutes. It waits until the terminal is idle, sends through the Orca CLI, and records when the agent finishes, with a one-line result i",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "gOps132.gray",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gOps132/gray-orca.git",
+        "ref": "main"
+      },
+      "description": "Launch the Gray CLI in the current Orca workspace.",
       "categories": [
         "commands-panels"
       ]
@@ -1719,6 +2043,18 @@
       ]
     },
     {
+      "id": "insforge.instabox",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/InsForge/orca-instabox-plugin.git",
+        "ref": "main"
+      },
+      "description": "Run each Orca workspace on its own Instabox cloud machine: created with the workspace, paused when it sleeps, deleted with it.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "Irozuku.backdrop",
       "source": {
         "kind": "git",
@@ -1887,6 +2223,18 @@
       ]
     },
     {
+      "id": "jimmarkunas.concord-room",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jimmarkunas/life-os-v7.git",
+        "ref": "main"
+      },
+      "description": "Live Concord message room inside Orca (right sidebar or a center tab): shows real agent messages, lets you message present agents, shows handoffs waiting for your Accept, and pulls Jira issues in the way Orca's own Tasks view does.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "joao-salvalagio.orca-ptbr",
       "source": {
         "kind": "git",
@@ -1971,6 +2319,18 @@
       ]
     },
     {
+      "id": "juanssilveira.vesper-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/juanssilveira/vesper-orca.git",
+        "ref": "main"
+      },
+      "description": "Peppermint and orange flavored dark theme, ported from the Vesper VS Code theme.",
+      "categories": [
+        "themes"
+      ]
+    },
+    {
       "id": "jz-wilson.tab-namer",
       "source": {
         "kind": "git",
@@ -1978,6 +2338,30 @@
         "ref": "main"
       },
       "description": "Names an agent's tab after its task when the agent first finishes. Rule-based; an optional Haiku mode runs with no tools.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "KaichenQu.multica-inbox",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/KaichenQu/orca-multica.git",
+        "ref": "main"
+      },
+      "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Kautiontape.cache-clock",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Kautiontape/orca-cache-clock.git",
+        "ref": "main"
+      },
+      "description": "Shows how long each Claude chat's prompt cache stays warm: a status bar item and a panel of all recent chats.",
       "categories": [
         "commands-panels"
       ]
@@ -2127,6 +2511,30 @@
       ]
     },
     {
+      "id": "LeoBessin.mongo-studio",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LeoBessin/orca-mongo-studio.git",
+        "ref": "main"
+      },
+      "description": "A full MongoDB client inside Orca: browse collections and edit documents, query with a query bar or the Query Builder, build aggregation pipelines stage by stage, and script in a Mongo Shell. Not affiliated with or endorsed by MongoDB, Inc.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "lielinah.pixel-office",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LielinaH/orca-pixel-office.git",
+        "ref": "main"
+      },
+      "description": "A pixel-art office where every Orca agent is a character and every project gets a room, with account badges and a usage limits board.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "lielinah.pixel-office",
       "source": {
         "kind": "git",
@@ -2170,6 +2578,18 @@
         "ref": "main"
       },
       "description": "View STEP CAD files (.step, .stp) in Orca: assemblies and parts as a part tree with color and visibility, surface or mesh view, mesh quality, size and unit from the file. The OpenCascade converter runs in a background worker, fully offline, with no permissions. Export a copy as G",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Lilykos.openrouter-usage",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Lilykos/orca-openrouter-usage.git",
+        "ref": "main"
+      },
+      "description": "Track OpenRouter credits and runway in your Orca sidebar: spend and tokens by day, model and token mix, a 26-week activity heatmap, spend and limits per API key, budgets with closable warnings, CSV exports and today's spend in the status bar. Add an optional DeepSeek key to see i",
       "categories": [
         "commands-panels"
       ]
@@ -2259,6 +2679,18 @@
       ]
     },
     {
+      "id": "local.flashforge-adv4-bridge",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/niratama/flashforge-adv4-orca-support.git",
+        "ref": "main"
+      },
+      "description": "Starts a local OctoPrint-compatible bridge and Device tab Web UI for Flashforge Adventurer 4.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "local.orca-pt-br",
       "source": {
         "kind": "git",
@@ -2280,6 +2712,30 @@
       "description": "Keep named .env / .env.local profiles (local, dev, prod) and switch a workspace between them from a sidebar panel, the status bar or a shortcut. Secrets stay in Orca's encrypted store.",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "lteawoo.settings-sync",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lteawoo/orca-settings-sync.git",
+        "ref": "main"
+      },
+      "description": "Sync Orca settings, keybindings and plugins across machines through a git repo or folder you own. Unofficial. Reads and writes Orca's local profile database and runs git on this machine.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "lucasAguiar11.zpl-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lucasAguiar11/zpl-viewer.git",
+        "ref": "main"
+      },
+      "description": "Preview Zebra ZPL labels offline as you type: syntax highlighting, search, PDF-style zoom and sample data for template placeholders.",
+      "categories": [
+        "languages"
       ]
     },
     {
@@ -2326,6 +2782,18 @@
         "ref": "main"
       },
       "description": "Mostra a cota de uso do Antigravity no rodapé e em um painel lateral com grupos de modelos e tempo de reset.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "MariaPallotti.orca-git-ide-view",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/MariaPallotti/orca-git-ide-view.git",
+        "ref": "main"
+      },
+      "description": "IDE-style Git tool window for Orca's sidebar: changes tree with checkboxes, commit and push, side-by-side diff, conflict resolution, a Log with the branch graph, and a Shelf.",
       "categories": [
         "commands-panels"
       ]
@@ -2379,6 +2847,18 @@
       ]
     },
     {
+      "id": "mattguetta.superset-dark-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mattguetta/orca-theme-superset-dark.git",
+        "ref": "main"
+      },
+      "description": "Thème sombre chaud (app + terminal) importé de Warp : fond #151110, accent orange #e07850.",
+      "categories": [
+        "themes"
+      ]
+    },
+    {
       "id": "mattjohnson.sbx-recipes",
       "source": {
         "kind": "git",
@@ -2388,6 +2868,18 @@
       "description": "Project-shared Docker Sandboxes (sbx) microVM recipes for Orca per-workspace environments.",
       "categories": [
         "remote-vms"
+      ]
+    },
+    {
+      "id": "maximechbt.beads-orca-ui",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/maximechbt/beads-orca-ui.git",
+        "ref": "main"
+      },
+      "description": "Your beads tasks beside your agents, and full screen in the middle of Orca: see what moves, change any task in place, and hand one to an agent in one press.",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -2475,6 +2967,18 @@
       ]
     },
     {
+      "id": "mgj96.claude-usage-miner",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mgj96/orca-claude-usage-miner.git",
+        "ref": "main"
+      },
+      "description": "Claude 계정별 5시간·주간 사용량을 보고 바로 전환합니다. 쓴 만큼 도트 광부가 버섯을 캐요. / See per-account Claude usage, switch accounts, and watch a pixel miner dig as you spend.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "MichelVelzr.ork-dbclient",
       "source": {
         "kind": "git",
@@ -2484,6 +2988,18 @@
       "description": "Explore and query PostgreSQL, MySQL, MariaDB, Percona, Microsoft SQL Server, SQLite and Redis from an Orca sidebar panel.",
       "categories": [
         "editors"
+      ]
+    },
+    {
+      "id": "Miinwan.vietnamese",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Miinwan/orca-vietnamese.git",
+        "ref": "main"
+      },
+      "description": "Gói giao diện tiếng Việt cho Orca.",
+      "categories": [
+        "languages"
       ]
     },
     {
@@ -2511,6 +3027,18 @@
       ]
     },
     {
+      "id": "mmusa-alacran.context-watch",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mmusa-alacran/orca-context-watch.git",
+        "ref": "main"
+      },
+      "description": "Reads Orca's chat database on this computer, read-only, to show how much of its context window each open agent chat uses, against a soft and a hard limit you set.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "mnm-matin.threadex",
       "source": {
         "kind": "git",
@@ -2520,6 +3048,18 @@
       "description": "Projects, workspaces and agent threads in one sidebar list, with pins, sections and subthreads.",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "mohammadraufzahed.snowfront",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mohammadraufzahed/omarchy-snowfront-theme.git",
+        "ref": "main"
+      },
+      "description": "Frosted charcoal and winter greens for Orca.",
+      "categories": [
+        "themes"
       ]
     },
     {
@@ -2607,6 +3147,18 @@
       ]
     },
     {
+      "id": "MrSyee.orca-session-monitoring",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/MrSyee/my-orca-plugins.git",
+        "ref": "main"
+      },
+      "description": "Shows the plan-board cards in progress for the focused repository, each task's stage, and what the Codex or Claude Code session named on the card is doing now.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "mswdev.fleet-monitor",
       "source": {
         "kind": "git",
@@ -2626,6 +3178,18 @@
         "ref": "main"
       },
       "description": "Publishes Orca agent status to Discord Rich Presence.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "naitsric.claude-procesos",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/naitsric/orca-claude-procesos.git",
+        "ref": "main"
+      },
+      "description": "Monitor for Claude Code sessions, the processes they start and the ones left orphaned, and the Git worktrees left open, with a verdict on which to close. In English and Spanish.",
       "categories": [
         "commands-panels"
       ]
@@ -2811,6 +3375,18 @@
       ]
     },
     {
+      "id": "passeth.bot-dashboard",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/passeth/orca-bot-dashboard-public.git",
+        "ref": "main"
+      },
+      "description": "Unofficial community plugin, not affiliated with Orca. Shows every Orca bot at a glance: the computer it lives on, its team, model, items, workers, routines, kanban, timeline and workspaces, plus an office panel where bots sit at desks or rest in a lounge. Read-only by default; a",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "pcauhi.hairline-theme",
       "source": {
         "kind": "git",
@@ -2871,6 +3447,18 @@
       ]
     },
     {
+      "id": "pinion05.server-stats",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/pinion05/orca-server-stats.git",
+        "ref": "main"
+      },
+      "description": "CPU, RAM, temperature and GPU use in the status bar: of this computer, or of the machine hosting a workspace on a paired Orca server.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "pinion05.todoist-viewer",
       "source": {
         "kind": "git",
@@ -2907,6 +3495,18 @@
       ]
     },
     {
+      "id": "piter75.gruvbox-material-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/piter75/orca-gruvbox-material-theme.git",
+        "ref": "main"
+      },
+      "description": "Warm Gruvbox Material dark and light themes in Medium contrast, with uniform panel backgrounds, subtle dividers, and matching syntax and terminal colors.",
+      "categories": [
+        "themes"
+      ]
+    },
+    {
       "id": "plozmun.redmine-tasks",
       "source": {
         "kind": "git",
@@ -2914,6 +3514,18 @@
         "ref": "main"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "posaune0423.account-router",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/posaune0423/dotagents.git",
+        "ref": "main"
+      },
+      "description": "Routes Claude Code and Codex to the account mapped for each repository owner.",
       "categories": [
         "commands-panels"
       ]
@@ -2967,6 +3579,18 @@
       ]
     },
     {
+      "id": "remipelloux.concerto",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/RemiPelloux/Concerto.git",
+        "ref": "main"
+      },
+      "description": "Plan or build a request with Concerto from a sidebar panel, in the current worktree or a new one.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "renhaha6.magpie-quotas",
       "source": {
         "kind": "git",
@@ -3010,6 +3634,18 @@
         "ref": "main"
       },
       "description": "Shorthand specs in your agent panel: spec-driven development that is agent-agnostic and token-efficient.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "rknightion.loop-board",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/rknightion/orca-plugins.git",
+        "ref": "main"
+      },
+      "description": "Shows agents, loop runs and pull requests that need attention.",
       "categories": [
         "commands-panels"
       ]
@@ -3135,6 +3771,30 @@
       ]
     },
     {
+      "id": "sanchman21.brain-rot-premium",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sanchman21/orca-brain-rot-premium.git",
+        "ref": "main"
+      },
+      "description": "Read Substack in a side panel: free posts in a clean reader, a For You feed, Explore by category, the newsletters you follow, and a Saved list. Optional sign-in opens Substack in an Orca browser tab, reads only substack.com's session cookie from it through the orca CLI, and keeps",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "seanrobertwright.orchon",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/seanrobertwright/Orchon.git",
+        "ref": "main"
+      },
+      "description": "Archon's runs, workflows and chat inside Orca. Unofficial; not made or endorsed by the Archon or Orca projects.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "senadaruc.grazr",
       "source": {
         "kind": "git",
@@ -3159,6 +3819,18 @@
       ]
     },
     {
+      "id": "Sergei-Popov.archive-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Sergei-Popov/orca-archive-viewer.git",
+        "ref": "main"
+      },
+      "description": "Browse archives in Orca's editor tabs: .zip, .jar, .apk, .whl, .epub and other ZIP files, .tar, .gz, .bz2, .xz and .zst, .tar.gz too. A file tree with sizes and dates, a filter, previews of text, images and hex, archives inside archives, old code page names and saving one file. R",
+      "categories": [
+        "editors"
+      ]
+    },
+    {
       "id": "Sergei-Popov.class-viewer",
       "source": {
         "kind": "git",
@@ -3168,6 +3840,30 @@
       "description": "Read compiled .class files in Orca's editor tabs: declarations in Java syntax, bytecode listed like javap, the file's structure and a linked constant pool. Jars, wars, ears, aars and jmods open as a tree of packages and classes. Offline, no JDK needed. Independent; not affiliated",
       "categories": [
         "remote-vms"
+      ]
+    },
+    {
+      "id": "Sergei-Popov.har-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Sergei-Popov/orca-har-viewer.git",
+        "ref": "main"
+      },
+      "description": "Shows .har and Playwright .har.zip files as a network log: request list, waterfall, filters and each request's headers, payload, response, cookies, timing and WebSocket frames. Copy as cURL, export an agent digest, save a masked copy. Independent; not affiliated with Playwright o",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Sergei-Popov.image-viewer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Sergei-Popov/orca-image-viewer.git",
+        "ref": "main"
+      },
+      "description": "Image formats Orca can't show, in its editor tabs: TIFF, HEIC and HEIF, PSD and PSB, EXR, HDR, TGA, DDS, QOI, ICNS, and the embedded previews of camera RAW files. Zoom to the pixel, pages, layers and mip levels, HDR exposure, channels, EXIF, XMP and GPS details, Save as PNG. Read",
+      "categories": [
+        "editors"
       ]
     },
     {
@@ -3219,6 +3915,18 @@
       ]
     },
     {
+      "id": "shaurgon.conport-orca",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/shaurgon/conport-orca.git",
+        "ref": "main"
+      },
+      "description": "Controls a ConPort project from Orca by SDD stage: epics in work with their spec and plan, specs waiting for a plan, ideas and team proposals, and epics outside SDD. Brainstorms an idea, plans and builds a spec, and starts the lead session of an epic in Claude Code, Codex or Curs",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "shelmecha.doki-terminal-dark-1",
       "source": {
         "kind": "git",
@@ -3240,6 +3948,30 @@
       "description": "Terminal color themes inspired by Doki Theme, termcn and other palette projects. Full credits in the README.",
       "categories": [
         "themes"
+      ]
+    },
+    {
+      "id": "shiroinock.desk-inbox",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/shiroinock/agent-plugins.git",
+        "ref": "main"
+      },
+      "description": "orca-desk の受け箱。ユーザーの TODO をチケットとして手元のファイルに貯め、開く先を Orca のタブで開き、答えを担当のエージェントに届ける。",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "ShoFukada.cockpit",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ShoFukada/agent-harness.git",
+        "ref": "main"
+      },
+      "description": "全案件の「私の番」を期限順に並べ、決める・送る・許す・見るをその場で返し、担当のチャットへ渡す。",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -3279,6 +4011,18 @@
       ]
     },
     {
+      "id": "SimplyCreateCode.copilot-chat-agent",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/SimplyCreateCode/github-copilot-for-orca-ade.git",
+        "ref": "main"
+      },
+      "description": "A chat panel for the official GitHub Copilot CLI, which you install and sign in to separately (needs a Copilot subscription). Independent project, not affiliated with or endorsed by GitHub or Microsoft; GitHub and Copilot are trademarks of GitHub, Inc., named only to indicate com",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "singray.doubleshift",
       "source": {
         "kind": "git",
@@ -3288,6 +4032,18 @@
       "description": "双击 Shift，搜文件、查内容、即刻预览。Windows Electron 悬浮窗，支持文件名与正文混合搜索、源码高亮和图片预览。",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "sjlee42.seasons",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sjlee42/seasons.git",
+        "ref": "main"
+      },
+      "description": "Four light themes, one for each season, with matching terminal palettes.",
+      "categories": [
+        "themes"
       ]
     },
     {
@@ -3327,6 +4083,18 @@
       ]
     },
     {
+      "id": "Sotoru.designmd",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Sotoru/orca-designmd.git",
+        "ref": "main"
+      },
+      "description": "Lint the workspace's DESIGN.md with Google's design.md linter, preview its colors, type, spacing and components, see what changed since the last commit, and export the tokens to Tailwind or DTCG.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "Sotoru.fallow",
       "source": {
         "kind": "git",
@@ -3334,6 +4102,18 @@
         "ref": "main"
       },
       "description": "Unused files, exports and dependencies, duplication, circular imports and complexity hotspots for JavaScript and TypeScript, from Fallow.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "Sotoru.versionlens",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Sotoru/versionlens.git",
+        "ref": "main"
+      },
+      "description": "See newer npm versions for every package.json dependency, update them in place, read changelogs, and catch peer conflicts and known vulnerabilities.",
       "categories": [
         "commands-panels"
       ]
@@ -3411,6 +4191,18 @@
       ]
     },
     {
+      "id": "StructWorks.richdown",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/StructWorks/richdown-orca.git",
+        "ref": "main"
+      },
+      "description": "Edit Markdown with a rich inline preview, editable tables, colored Mermaid diagrams, Gherkin boards, and Markdown lint and formatting.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "superfly.sprites",
       "source": {
         "kind": "git",
@@ -3459,6 +4251,18 @@
       ]
     },
     {
+      "id": "Tauri-EPO.pstack-orca",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Tauri-EPO/pstack-orca.git",
+        "ref": "main"
+      },
+      "description": "Community port of pstack, Lauren Tan's skill pack for rigorous agent work, with five skills by Matt Pocock. Installs the skills for Claude Code, Codex, Antigravity, Cursor and Grok, and routes delegated work to Orca workers.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "tautcius.omp-agent-panel",
       "source": {
         "kind": "git",
@@ -3492,6 +4296,30 @@
       "description": "Run each orca workspace in an isolated tenki.cloud sandbox — per-second-billed cloud Linux VMs with pause/resume and automatic teardown.",
       "categories": [
         "remote-vms"
+      ]
+    },
+    {
+      "id": "Tenvan.orca-cockpit",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Tenvan/orca-cockpit.git",
+        "ref": "main"
+      },
+      "description": "Cockpit: Agents, Workspaces, Terminal-Ausgabe, Notizen und Farben auf einen Blick, in Orange und Lila.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "tesser-sh.tesser",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/tesser-sh/orca-plugin.git",
+        "ref": "main"
+      },
+      "description": "The tesser box behind each workspace: whether it is awake, and the localhost link to its dev server. Your code stays in the workspace.",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -3543,6 +4371,18 @@
       ]
     },
     {
+      "id": "The-Barn-Labs.system-strip",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/The-Barn-Labs/orca-system-strip.git",
+        "ref": "main"
+      },
+      "description": "CPU, GPU, memory, disk, network, battery and a clock in Orca's bottom status bar.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "thiagocorreanet.orca-drawio",
       "source": {
         "kind": "git",
@@ -3555,6 +4395,18 @@
       ]
     },
     {
+      "id": "thisisryanswift.scratchpad",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/thisisryanswift/orca-scratchpad.git",
+        "ref": "main"
+      },
+      "description": "A small to-do list for each workspace, in the right sidebar. It lives in a plain Markdown file in a synced folder, so your agents can read and edit it too.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "Thundernerd.orcaoverview",
       "source": {
         "kind": "git",
@@ -3562,6 +4414,18 @@
         "ref": "main"
       },
       "description": "Every project and its ticket workspaces in one panel: what needs you first, and one-click /launch-tickets, /merge-tickets, /clean-workspaces and /write-ticket.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "TiagoDanin.flutter",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/TiagoDanin/Orca-Flutter.git",
+        "ref": "main"
+      },
+      "description": "Flutter and Dart support for Orca",
       "categories": [
         "commands-panels"
       ]
@@ -3600,6 +4464,18 @@
       "description": "Tracks per-account quota % vs per-model token breakdown and API dollar value ($/1%), with weekly/monthly trends to detect quota enshittification.",
       "categories": [
         "commands-panels"
+      ]
+    },
+    {
+      "id": "tomasmarik-sys.czech",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/tomasmarik-sys/orca-czech.git",
+        "ref": "main"
+      },
+      "description": "Přeloží rozhraní Orcy do češtiny.",
+      "categories": [
+        "languages"
       ]
     },
     {
@@ -3646,6 +4522,18 @@
         "ref": "main"
       },
       "description": "Shortcut stories and sub-tasks in Orca: browse your work, start worktrees from sub-tasks and keep Shortcut in step.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "trungbkit.git-graph",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/trungbkit/git-karen.git",
+        "ref": "main"
+      },
+      "description": "Commit graph of the focused workspace's repository: branches, tags, stashes and uncommitted changes, with commit details.",
       "categories": [
         "commands-panels"
       ]
@@ -3744,6 +4632,18 @@
       "description": "Material Palenight for Orca: Palenight, Palenight Italic, Palenight Operator and Palenight (Mild Contrast) with matching code and terminal colors.",
       "categories": [
         "themes"
+      ]
+    },
+    {
+      "id": "VictorHMH18713.git-graph-diff",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/VictorHMH18713/orca-git-graph-diff.git",
+        "ref": "main"
+      },
+      "description": "Multi-repo Git Graph &amp; Diff viewer for Orca (local &amp; SSH): visualize branch commit graphs, auto-follow active workspaces, inspect working-tree diffs, and compare commits or branches.",
+      "categories": [
+        "commands-panels"
       ]
     },
     {
@@ -3879,6 +4779,18 @@
       ]
     },
     {
+      "id": "wooseungw.rich-tex-editor",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/wooseungw/rich-tex-editor.git",
+        "ref": "main"
+      },
+      "description": "A rich LaTeX editor for .tex files: a visual mode that renders math, headings, tables, images and TikZ pictures (drawn by your own TeX) as you type, a split mode with a live preview, and drag-and-drop images.",
+      "categories": [
+        "editors"
+      ]
+    },
+    {
       "id": "wqliang.wecom-bridge",
       "source": {
         "kind": "git",
@@ -3939,6 +4851,30 @@
       ]
     },
     {
+      "id": "yoshhiide.codex-session-inspector",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/yoshhiide/orca-plugin-codex-session-inspector.git",
+        "ref": "main"
+      },
+      "description": "Inspect Codex sessions, command failures, and associated runtime logs in the Orca sidebar.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "yoshhiide.session-board",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/yoshhiide/orca-plugin-session-board.git",
+        "ref": "main"
+      },
+      "description": "Track Bot work and regular Orca sessions together in the sidebar.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "ysamjo.harness-route",
       "source": {
         "kind": "git",
@@ -3951,6 +4887,18 @@
       ]
     },
     {
+      "id": "yukiumi13.typst-preview",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/yukiumi13/orca-typst-preview.git",
+        "ref": "main"
+      },
+      "description": "Edit Typst beside a live preview using the current Orca workspace and its existing host connection.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
       "id": "yyq19990828.orchestration-panel",
       "source": {
         "kind": "git",
@@ -3958,6 +4906,18 @@
         "ref": "main"
       },
       "description": "Visual multi-agent task DAG workbench for Orca: live coordination modes, hexagonal approval gates, scoped Session wakeups, native resume, and a self-hosted embedded backend.",
+      "categories": [
+        "commands-panels"
+      ]
+    },
+    {
+      "id": "zb4608656.session-organizer",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/zb4608656/orca-session-enhance.git",
+        "ref": "main"
+      },
+      "description": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
       "categories": [
         "commands-panels"
       ]
