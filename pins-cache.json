@@ -1386,5 +1386,325 @@
   "yyq19990828/orchestration-panel": {
     "ref": "main",
     "source": "default"
+  },
+  "adam-jackson-cf/oh-mi-pi-config": {
+    "ref": "main",
+    "source": "default"
+  },
+  "andypeters/orca-changes-and-pr": {
+    "ref": "main",
+    "source": "default"
+  },
+  "apple-ouyang/orca-antigravity-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "apple-ouyang/orca-live-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "apple-ouyang/orca-office-preview": {
+    "ref": "main",
+    "source": "default"
+  },
+  "BautistaPessagno/orca-linear": {
+    "ref": "main",
+    "source": "default"
+  },
+  "bit0x43/amber-chronometer-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "CedarLoom/orca-cedarloom": {
+    "ref": "main",
+    "source": "default"
+  },
+  "CedarLoom/orca-cswap": {
+    "ref": "main",
+    "source": "default"
+  },
+  "chabinhwang/orca-hwp-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "cobeo2004/context-switcher": {
+    "ref": "main",
+    "source": "default"
+  },
+  "crilofer/orca-streamdeck": {
+    "ref": "main",
+    "source": "default"
+  },
+  "davide97g/orchina": {
+    "ref": "main",
+    "source": "default"
+  },
+  "DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN": {
+    "ref": "main",
+    "source": "default"
+  },
+  "devopsfortunato/orca-auto-compact": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dimsedra/borderless-mono": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dnslin/refra": {
+    "ref": "main",
+    "source": "default"
+  },
+  "dohaidang/orca-request-lab": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Ebbop/orca-italiano": {
+    "ref": "main",
+    "source": "default"
+  },
+  "eliaheinzer/orca-nova-panel": {
+    "ref": "main",
+    "source": "default"
+  },
+  "FelipeMayerDev/omarchy-theme-sync": {
+    "ref": "main",
+    "source": "default"
+  },
+  "fiddeb/specplanner": {
+    "ref": "main",
+    "source": "default"
+  },
+  "FrancisVega/claude-cache-panel": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Fullchee/orca-you-should-know": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gokul-kulkarni/narada-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gokul-kulkarni/objectlens": {
+    "ref": "main",
+    "source": "default"
+  },
+  "gOps132/gray-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "InsForge/orca-instabox-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "jimmarkunas/life-os-v7": {
+    "ref": "main",
+    "source": "default"
+  },
+  "juanssilveira/vesper-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "KaichenQu/orca-multica": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Kautiontape/orca-cache-clock": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LeoBessin/orca-mongo-studio": {
+    "ref": "main",
+    "source": "default"
+  },
+  "LielinaH/orca-pixel-office": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Lilykos/orca-openrouter-usage": {
+    "ref": "main",
+    "source": "default"
+  },
+  "lteawoo/orca-settings-sync": {
+    "ref": "main",
+    "source": "default"
+  },
+  "lucasAguiar11/zpl-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "MariaPallotti/orca-git-ide-view": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mattguetta/orca-theme-superset-dark": {
+    "ref": "main",
+    "source": "default"
+  },
+  "maximechbt/beads-orca-ui": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mgj96/orca-claude-usage-miner": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Miinwan/orca-vietnamese": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mmusa-alacran/orca-context-watch": {
+    "ref": "main",
+    "source": "default"
+  },
+  "mohammadraufzahed/omarchy-snowfront-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "MrSyee/my-orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "naitsric/orca-claude-procesos": {
+    "ref": "main",
+    "source": "default"
+  },
+  "niratama/flashforge-adv4-orca-support": {
+    "ref": "main",
+    "source": "default"
+  },
+  "passeth/orca-bot-dashboard-public": {
+    "ref": "main",
+    "source": "default"
+  },
+  "pinion05/orca-server-stats": {
+    "ref": "main",
+    "source": "default"
+  },
+  "piter75/orca-gruvbox-material-theme": {
+    "ref": "main",
+    "source": "default"
+  },
+  "posaune0423/dotagents": {
+    "ref": "main",
+    "source": "default"
+  },
+  "RemiPelloux/Concerto": {
+    "ref": "main",
+    "source": "default"
+  },
+  "rknightion/orca-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "sanchman21/orca-brain-rot-premium": {
+    "ref": "main",
+    "source": "default"
+  },
+  "seanrobertwright/Orchon": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sergei-Popov/orca-archive-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sergei-Popov/orca-har-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sergei-Popov/orca-image-viewer": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shaurgon/conport-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "shiroinock/agent-plugins": {
+    "ref": "main",
+    "source": "default"
+  },
+  "ShoFukada/agent-harness": {
+    "ref": "main",
+    "source": "default"
+  },
+  "SimplyCreateCode/github-copilot-for-orca-ade": {
+    "ref": "main",
+    "source": "default"
+  },
+  "sjlee42/seasons": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sotoru/orca-designmd": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Sotoru/versionlens": {
+    "ref": "main",
+    "source": "default"
+  },
+  "StructWorks/richdown-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Tauri-EPO/pstack-orca": {
+    "ref": "main",
+    "source": "default"
+  },
+  "Tenvan/orca-cockpit": {
+    "ref": "main",
+    "source": "default"
+  },
+  "tesser-sh/orca-plugin": {
+    "ref": "main",
+    "source": "default"
+  },
+  "The-Barn-Labs/orca-system-strip": {
+    "ref": "main",
+    "source": "default"
+  },
+  "thisisryanswift/orca-scratchpad": {
+    "ref": "main",
+    "source": "default"
+  },
+  "TiagoDanin/Orca-Flutter": {
+    "ref": "main",
+    "source": "default"
+  },
+  "tomasmarik-sys/orca-czech": {
+    "ref": "main",
+    "source": "default"
+  },
+  "trungbkit/git-karen": {
+    "ref": "main",
+    "source": "default"
+  },
+  "VictorHMH18713/orca-git-graph-diff": {
+    "ref": "main",
+    "source": "default"
+  },
+  "wooseungw/rich-tex-editor": {
+    "ref": "main",
+    "source": "default"
+  },
+  "yoshhiide/orca-plugin-codex-session-inspector": {
+    "ref": "main",
+    "source": "default"
+  },
+  "yoshhiide/orca-plugin-session-board": {
+    "ref": "main",
+    "source": "default"
+  },
+  "yukiumi13/orca-typst-preview": {
+    "ref": "main",
+    "source": "default"
+  },
+  "zb4608656/orca-session-enhance": {
+    "ref": "main",
+    "source": "default"
   }
 }
